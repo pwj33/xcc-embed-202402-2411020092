@@ -1,0 +1,56 @@
+[
+  {
+    "misalignment": 1,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  },
+  {
+    "misalignment": 2,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  },
+  {
+    "misalignment": 3,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  },
+  {
+    "misalignment": 4,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  },
+  {
+    "misalignment": 5,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  },
+  {
+    "misalignment": 6,
+    "tx": "1A 0C 01 02 10 38 09",
+    "messages": [
+      "ACK,PROBE",
+      "ACK,TIME",
+      "TIME,OK,2026-12-01 Tuesday 16:56:09"
+    ]
+  }
+]

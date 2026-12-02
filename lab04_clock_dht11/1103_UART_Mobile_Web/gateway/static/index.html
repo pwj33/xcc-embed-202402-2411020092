@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04111c">
+  <title>ENV / STATION · STM32 DHT11</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="simulation-banner" class="simulation-banner" hidden>
+    SIMULATION · 模拟数据，不是实板验收
+  </div>
+
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span>ENV / STATION</span>
+      </div>
+      <div class="device-mark">STM32 · DHT11</div>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">LOCAL ENVIRONMENT TELEMETRY</p>
+      <h1 id="page-title">感知此刻的环境</h1>
+      <p class="hero-copy">温度与湿度，来自开发板的实时测量。</p>
+      <div id="connection" class="connection waiting" role="status" aria-live="polite">
+        <i></i><span>正在连接本地网关</span>
+      </div>
+    </section>
+
+    <section class="measurements" aria-label="实时环境测量">
+      <article class="measurement temperature">
+        <div class="measurement-heading">
+          <div>
+            <p class="label">环境温度</p>
+            <p class="label-en">TEMPERATURE</p>
+          </div>
+        </div>
+        <div class="measurement-body">
+          <div class="reading">
+            <span id="temperature-value">--</span><small>°C</small>
+          </div>
+          <canvas id="temperature-spark" aria-label="温度短期趋势"></canvas>
+        </div>
+        <p class="range">MIN <span id="temperature-min">--</span> / MAX <span id="temperature-max">--</span></p>
+      </article>
+
+      <article class="measurement humidity">
+        <div class="measurement-heading">
+          <div>
+            <p class="label">相对湿度</p>
+            <p class="label-en">HUMIDITY</p>
+          </div>
+        </div>
+        <div class="measurement-body">
+          <div class="reading">
+            <span id="humidity-value">--</span><small>%RH</small>
+          </div>
+          <canvas id="humidity-spark" aria-label="湿度短期趋势"></canvas>
+        </div>
+        <p class="range">MIN <span id="humidity-min">--</span> / MAX <span id="humidity-max">--</span></p>
+      </article>
+    </section>
+
+    <section class="trend-panel" aria-labelledby="trend-title">
+      <div class="section-heading">
+        <h2 id="trend-title">环境趋势</h2>
+        <span><b id="sample-count">0</b> SAMPLES</span>
+      </div>
+      <div class="legend">
+        <span class="temp-legend">温度 °C</span>
+        <span class="humidity-legend">湿度 %RH</span>
+        <span class="scale-note">各曲线独立量程</span>
+      </div>
+      <canvas id="trend-chart" aria-label="温度和湿度历史趋势"></canvas>
+    </section>
+
+    <section class="metadata" aria-label="链路与数据状态">
+      <div>
+        <p>电脑收到数据的时间</p>
+        <strong id="received-at">--</strong>
+      </div>
+      <div>
+        <p>采集序号</p>
+        <strong id="sequence">--</strong>
+      </div>
+      <div>
+        <p>开发板软件时钟</p>
+        <strong id="device-clock">--</strong>
+      </div>
+      <div>
+        <p>传感器状态</p>
+        <strong id="sensor-status">等待数据</strong>
+      </div>
+      <div>
+        <p>数据时效</p>
+        <strong id="data-age">--</strong>
+      </div>
+      <div>
+        <p>串口连接</p>
+        <strong id="serial-status">连接中</strong>
+      </div>
+    </section>
+
+    <section class="sync-panel" aria-labelledby="sync-title">
+      <button id="sync-button" type="button">
+        <span id="sync-title">使用上位机时间校准开发板</span>
+      </button>
+      <p id="sync-message" role="status" aria-live="polite">开发板尚未确认校时</p>
+    </section>
+
+    <footer>
+      <span>SERIAL TO WEB</span>
+      <span>LOCAL NETWORK</span>
+      <span>115200 BPS</span>
+    </footer>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

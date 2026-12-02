@@ -1,0 +1,11 @@
+tests/host/*.exe
+tests/host/bin/
+tests/gateway/*.log
+tests/hardware/*.log
+__pycache__/
+*.pyc
+*.uvguix.*
+MDK-ARM/Template/app_*.d
+MDK-ARM/Template/app_*.o
+MDK-ARM/Template/dht11*.d
+MDK-ARM/Template/dht11*.o
